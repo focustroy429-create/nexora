@@ -1,0 +1,60 @@
+NEXORA — VERSION HORS CONNEXION AMÉLIORÉE
+========================================
+
+OUVRIR L'APPLICATION
+1. Décompresser NEXORA_VERSION_HORS_CONNEXION.zip sur le PC.
+2. Ouvrir le dossier NEXORA_OFFLINE.
+3. Double-cliquer sur index.html (Chrome, Edge ou Firefox récent).
+4. Aucun serveur, compte Internet ou installation n'est nécessaire.
+
+FONCTIONS DISPONIBLES
+- Création de compte et connexion locale.
+- Déconnexion et session de navigateur.
+- Profil professionnel : modification du nom, métier, pays, secteur,
+  présentation et compétences.
+- Annuaire de profils de démonstration et membres créés sur l'appareil.
+- Recherche par nom, métier ou compétence.
+- Filtres par pays et secteur.
+- Fiche détaillée d'un professionnel.
+- Envoi local de demandes de connexion.
+- Espace Réseau : invitations reçues, acceptation/refus, connexions acceptées.
+- Ajout/retrait de profils favoris.
+- Messagerie locale avec historique conservé dans le navigateur.
+- Export et import d'une sauvegarde JSON.
+- Affichage de la taille approximative des données locales.
+- Interface responsive pour ordinateur et téléphone.
+
+TEST RAPIDE CONSEILLÉ POUR LE JURY
+1. Créer un compte avec une adresse fictive et un mot de passe de démonstration.
+2. Ouvrir « Découvrir », rechercher « développeuse » ou filtrer par pays.
+3. Ouvrir une fiche et envoyer une demande de connexion.
+4. Ajouter un profil aux favoris (bouton ☆/★), puis consulter « Réseau ».
+5. Ouvrir un profil, démarrer une conversation et envoyer un message.
+6. Modifier la présentation dans « Mon profil ».
+7. Exporter une sauvegarde depuis « Accueil ».
+8. Fermer puis rouvrir le navigateur : les données restent dans le même profil navigateur.
+
+IMPORTANT — LIMITES HONNÊTES DU PROTOTYPE
+- Les données sont enregistrées dans le stockage local du navigateur sur cet appareil.
+- Deux ordinateurs ne partagent pas automatiquement leurs comptes, invitations ou messages.
+- Les profils fournis sont fictifs et servent uniquement à la démonstration.
+- Les invitations et messages sont des interactions locales de démonstration ;
+  ils ne sont pas transmis à de vraies personnes.
+- Il n'y a pas encore de serveur, de base de données distante, de synchronisation,
+  d'envoi réel d'e-mails, ni de communication Internet entre utilisateurs.
+- Le hachage du mot de passe de cette maquette n'est pas adapté à la production.
+  Ne pas utiliser de vrais mots de passe ni de données confidentielles.
+- Pour une mise en production, il faudra une API sécurisée, un stockage serveur,
+  un vrai système d'authentification, des autorisations, HTTPS et des sauvegardes.
+
+DÉPANNAGE
+- Si l'application semble vide, vérifier que JavaScript est activé dans le navigateur.
+- Utiliser de préférence une version récente de Chrome, Edge ou Firefox.
+- Ne pas ouvrir le fichier en mode aperçu d'un gestionnaire de fichiers : choisir
+  « Ouvrir avec » puis un navigateur.
+- Ne pas effacer les données du navigateur avant d'avoir exporté une sauvegarde.
+- Pour déplacer le compte sur un autre ordinateur : exporter le JSON depuis le
+  premier appareil, puis importer ce fichier sur le second après création/connexion
+  au compte correspondant. L'import vérifie que le compte existe dans le fichier.
+
+NEXORA — « Les compétences n'ont pas de frontières. »
